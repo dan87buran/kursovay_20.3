@@ -1,7 +1,7 @@
 # Конфигурационные параметры
 DB_NAME = "hh_vacancies"
 DB_USER = "postgres"
-DB_PASSWORD = "your_password"  # Замените на ваш пароль
+DB_PASSWORD = "24012004"
 DB_HOST = "localhost"
 DB_PORT = "5432"
 
